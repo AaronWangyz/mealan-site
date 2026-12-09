@@ -7,57 +7,149 @@
 <meta name="description" content="Mealan is an iPhone app for planning a week of home cooking: write or import recipes, pick what to eat each day, and get one shopping list the whole household shares.">
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
 </head>
 <body>
+<div class="wrap">
 
-<nav class="nav">
-  <a class="brand" href="/">Mealan</a>
-  <span class="spacer"></span>
-  <a href="/support">Support</a>
-  <a href="/zh/">中文</a>
-</nav>
+<header class="top">
+  <a class="brand" href="/"><img src="/icon.png" width="32" height="32" alt="">Mealan</a>
+  <span class="grow"></span>
+  <a class="plain" href="/support">Support</a>
+  <a class="plain" href="/zh/" lang="zh-Hans">中文</a>
+</header>
 
 <main>
-  <div class="hero">
-    <img class="mark" src="/icon.png" width="76" height="76" alt="Mealan">
-    <h1>Plan the week's cooking</h1>
-    <p>Mealan is an iPhone app for home cooking: write or import your recipes, pick what to
-       eat each day, and get one shopping list — shared with the people you cook for.</p>
-    <span class="status">In development · not on the App Store yet</span>
-  </div>
+  <section class="hero">
+    <span class="badge">In development. Not on the App Store yet.</span>
+    <h1>Plan the week's cooking together</h1>
+    <p class="sub">Write or import your recipes, pick what to eat each day, and get one
+      shopping list, shared with the people you cook for.</p>
 
-  <div class="cards">
-    <div class="card">
-      <h3>Recipes that fill themselves in</h3>
-      <p>Write the steps and Mealan picks out the ingredients and amounts as you type, in
-         English or Chinese. Or import one from a link.</p>
-    </div>
-    <div class="card">
-      <h3>A week at a glance</h3>
-      <p>Pick meals for each day. The shopping list adds itself up across the week, sorted
-         the way a supermarket is laid out.</p>
-    </div>
-    <div class="card">
-      <h3>One plan for the household</h3>
-      <p>Share the week with your family. They can edit the plan and tick things off the
-         list, and they don't need their own subscription.</p>
-    </div>
-  </div>
+    <div class="stage" role="img" aria-label="The Mealan week plan on an iPhone, with recognised ingredients and a shared shopping list beside it">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="bar"><b>Week plan</b><span>This week</span></div>
+          <div class="grid7">
+            <span></span><span class="h">Breakfast</span><span class="h">Lunch</span><span class="h">Dinner</span>
+            <span class="d">Mon</span><span class="m">Chicken congee</span><span class="m e"></span><span class="m">Tomato &amp; egg stir-fry</span>
+            <span class="d">Tue</span><span class="m e"></span><span class="m">Leftover congee</span><span class="m">Pan-seared steak</span>
+            <span class="d today">Wed</span><span class="m">Overnight oats</span><span class="m e"></span><span class="m">Mapo tofu</span>
+            <span class="d">Thu</span><span class="m e"></span><span class="m">Pasta bake</span><span class="m">Garlic broccoli</span>
+            <span class="d">Fri</span><span class="m">Overnight oats</span><span class="m e"></span><span class="m">Tomato &amp; egg stir-fry</span>
+            <span class="d">Sat</span><span class="m e"></span><span class="m e"></span><span class="m">Braised beef brisket</span>
+            <span class="d">Sun</span><span class="m">Pancakes</span><span class="m">Noodle soup</span><span class="m e"></span>
+          </div>
+        </div>
+      </div>
 
-  <ul class="links">
-    <li><a href="/support">Support and common questions <span>Get help, or write to us</span></a></li>
-    <li><a href="/privacy">Privacy Policy <span>What the app stores, and how to delete it</span></a></li>
-    <li><a href="/terms">Terms of Use <span>Including the subscription terms</span></a></li>
-  </ul>
+      <div class="float float-l" aria-hidden="true">
+        <div class="t">Found in your steps</div>
+        <div class="row"><span>Pork belly</span><span class="q">500 g</span></div>
+        <div class="row"><span>Ginger</span><span class="q">2 slices</span></div>
+        <div class="row"><span>Cooking wine</span><span class="q">1 tbsp</span></div>
+      </div>
+
+      <div class="float float-r" aria-hidden="true">
+        <div class="t">Shopping list</div>
+        <div class="tick on"><i></i><span class="n">Tomato, 4<small>Tomato &amp; egg stir-fry ×2</small></span></div>
+        <div class="tick"><i></i><span>Eggs, 6<small>Tomato &amp; egg stir-fry ×2</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="problem">
+    <span class="before">Recipes sit in browser tabs. The plan lives in one person's head.
+      The list is on the fridge, and someone still forgets the garlic.</span>
+    <span class="after">Mealan keeps all three in one place your household shares.</span>
+  </p>
+
+  <section class="bento" aria-label="What Mealan does">
+    <article class="tile t-steps">
+      <h2>Write the steps. The ingredients fill themselves in.</h2>
+      <p>As you type each step, Mealan picks out what you'll need and how much.</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="step">Dice <mark>500 g of pork belly</mark>, blanch with <mark>2 slices of ginger</mark> and <mark>1 tbsp cooking wine</mark>.</div>
+          <div class="found"><span>pork belly 500 g</span><span>ginger 2 slices</span><span>cooking wine 1 tbsp</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-list">
+      <h2>One list for the whole week</h2>
+      <p>Cook something twice and the amounts double. Items are grouped the way a supermarket
+        is laid out, with seasonings last.</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="progress">4 of 12 bought <b></b></div>
+          <div class="aisle">Vegetables</div>
+          <div class="tick on"><i></i><span class="n">Tomato<small>Tomato &amp; egg stir-fry ×2</small></span><span class="q">4</span></div>
+          <div class="tick on"><i></i><span class="n">Broccoli<small>Garlic broccoli</small></span><span class="q">2</span></div>
+          <div class="tick"><i></i><span>Potato<small>Braised beef brisket</small></span><span class="q">3</span></div>
+          <div class="aisle">Meat</div>
+          <div class="tick on"><i></i><span class="n">Beef brisket<small>Braised beef brisket</small></span><span class="q">600 g</span></div>
+          <div class="tick"><i></i><span>Pork mince<small>Mapo tofu</small></span><span class="q">200 g</span></div>
+          <div class="aisle">Eggs and dairy</div>
+          <div class="tick on"><i></i><span class="n">Eggs<small>Tomato &amp; egg stir-fry ×2</small></span><span class="q">6</span></div>
+          <div class="aisle">Seasonings</div>
+          <div class="tick"><i></i><span>Soy sauce<small>Braised beef brisket, Mapo tofu</small></span><span class="q">3 tbsp</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-share">
+      <h2>Share the week with your household</h2>
+      <p>Enter their six-character code. They can plan meals and tick off the list, and they don't need their own subscription.</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="code"><span>K</span><span>7</span><span>Q</span><span>2</span><span>M</span><span>F</span></div>
+          <div class="people">
+            <div class="person"><span class="avatar a1">S</span><span>Sam<small>Owns the plan</small></span></div>
+            <div class="person"><span class="avatar a2">A</span><span>Alex<small>Can edit the plan and the list</small></span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-lang">
+      <h2>English or 中文, even in one recipe</h2>
+      <p>Mealan reads each step in the language it's written in, so everyone can write the way they cook.</p>
+      <div class="ui lang" aria-hidden="true">
+        <div class="well">
+          <div class="step">Add <mark>1/2 cup soy sauce</mark> and <mark>1 1/2 tsp sugar</mark>.</div>
+          <div class="step" lang="zh-Hans">锅里放<mark>少许油</mark>，下<mark>冰糖30g</mark>小火炒糖色。</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-import">
+      <h2>Bring recipes in from a link</h2>
+      <p>Paste a link from a recipe site. Mealan fills in the name, steps and ingredients for you to check.</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="url">recipetineats.com/beef-and-broccoli</div>
+          <div class="got"><span><b>9</b>steps</span><span><b>15</b>ingredients</span><span><b>4</b>servings</span></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <nav class="more" aria-label="Help and legal">
+    <a class="pill-link" href="/support"><b>Support and common questions</b><span>Get help, or write to us</span></a>
+    <a class="pill-link" href="/privacy"><b>Privacy Policy</b><span>What the app stores, and how to delete it</span></a>
+    <a class="pill-link" href="/terms"><b>Terms of Use</b><span>Including the subscription terms</span></a>
+  </nav>
 </main>
 
-<footer>
-  Mealan / 排排菜 <span class="sep">·</span>
-  <a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a> <span class="sep">·</span>
-  <a href="/privacy">Privacy</a> <span class="sep">·</span>
+<footer class="foot">
+  <span>Mealan / 排排菜</span>
+  <span class="grow"></span>
+  <a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a>
+  <a href="/privacy">Privacy</a>
   <a href="/terms">Terms</a>
 </footer>
 
+</div>
 </body>
 </html>

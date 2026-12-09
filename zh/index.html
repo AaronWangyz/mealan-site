@@ -7,54 +7,146 @@
 <meta name="description" content="排排菜是一个 iPhone App：写菜谱或从链接导入，排好一周吃什么，买菜清单自动汇总，还能和家里人共用同一份菜单。">
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
 </head>
 <body>
+<div class="wrap">
 
-<nav class="nav">
-  <a class="brand" href="/zh/">排排菜</a>
-  <span class="spacer"></span>
-  <a href="/zh/support">支持</a>
-  <a href="/">English</a>
-</nav>
+<header class="top">
+  <a class="brand" href="/zh/"><img src="/icon.png" width="32" height="32" alt="">排排菜</a>
+  <span class="grow"></span>
+  <a class="plain" href="/zh/support">支持</a>
+  <a class="plain" href="/" lang="en">English</a>
+</header>
 
 <main>
-  <div class="hero">
-    <img class="mark" src="/icon.png" width="76" height="76" alt="排排菜">
-    <h1>排好这一周的菜</h1>
-    <p>排排菜是一个做家常饭用的 iPhone App：写菜谱或从链接导入，排好每天吃什么，
-       买菜清单自动汇总 —— 还能和一起吃饭的人共用同一份菜单。</p>
-    <span class="status">开发中 · 还没上架 App Store</span>
-  </div>
+  <section class="hero">
+    <span class="badge">开发中，还没上架 App Store</span>
+    <h1><span class="ph">和家里人一起，</span><span class="ph">排好这一周的菜</span></h1>
+    <p class="sub">写菜谱或从链接导入，排好每天吃什么，买菜清单自动汇总，和一起吃饭的人共用同一份。</p>
 
-  <div class="cards">
-    <div class="card">
-      <h3>写步骤，食材自己冒出来</h3>
-      <p>把做法一步步写下来，食材和用量边写边自动识别，中英文都认。也可以从链接导入别人的菜谱。</p>
-    </div>
-    <div class="card">
-      <h3>一周一眼看完</h3>
-      <p>给每天挑好菜，买菜清单按整周自动汇总、用量相加，分类顺序按超市的动线排。</p>
-    </div>
-    <div class="card">
-      <h3>一家人共用一份菜单</h3>
-      <p>把这一周分享给家里人。他们能一起排菜、一起勾清单，而且不需要自己订阅。</p>
-    </div>
-  </div>
+    <div class="stage" role="img" aria-label="iPhone 上排排菜的一周菜单，旁边是自动识别出的食材和共用的买菜清单">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="bar"><b>一周菜单</b><span>本周</span></div>
+          <div class="grid7">
+            <span></span><span class="h">早餐</span><span class="h">午餐</span><span class="h">晚餐</span>
+            <span class="d">周一</span><span class="m">皮蛋瘦肉粥</span><span class="m e"></span><span class="m">番茄炒蛋</span>
+            <span class="d">周二</span><span class="m e"></span><span class="m">葱油拌面</span><span class="m">香煎牛排</span>
+            <span class="d today">周三</span><span class="m">小米粥</span><span class="m e"></span><span class="m">麻婆豆腐</span>
+            <span class="d">周四</span><span class="m e"></span><span class="m">扬州炒饭</span><span class="m">蒜蓉西兰花</span>
+            <span class="d">周五</span><span class="m">豆浆油条</span><span class="m e"></span><span class="m">可乐鸡翅</span>
+            <span class="d">周六</span><span class="m e"></span><span class="m e"></span><span class="m">土豆炖牛腩</span>
+            <span class="d">周日</span><span class="m">煎饺</span><span class="m">番茄炒蛋</span><span class="m e"></span>
+          </div>
+        </div>
+      </div>
 
-  <ul class="links">
-    <li><a href="/zh/support">支持与常见问题 <span>遇到问题怎么找我们</span></a></li>
-    <li><a href="/zh/privacy">隐私政策 <span>App 存了什么、怎么删掉</span></a></li>
-    <li><a href="/zh/terms">使用条款 <span>含订阅条款</span></a></li>
-  </ul>
+      <div class="float float-l" aria-hidden="true">
+        <div class="t">从步骤里识别出</div>
+        <div class="row"><span>五花肉</span><span class="q">500g</span></div>
+        <div class="row"><span>姜</span><span class="q">2片</span></div>
+        <div class="row"><span>料酒</span><span class="q">1勺</span></div>
+      </div>
+
+      <div class="float float-r" aria-hidden="true">
+        <div class="t">购物清单</div>
+        <div class="tick on"><i></i><span class="n">番茄 4个<small>番茄炒蛋 ×2</small></span></div>
+        <div class="tick"><i></i><span>鸡蛋 6个<small>番茄炒蛋 ×2</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="problem">
+    <span class="before">菜谱散在收藏夹和截图里，这周吃什么只有一个人记得，清单贴在冰箱上，到了超市还是忘了买蒜。</span>
+    <span class="after">排排菜把这三件事放进同一个地方，全家一起用。</span>
+  </p>
+
+  <section class="bento" aria-label="排排菜能做什么">
+    <article class="tile t-steps">
+      <h2>写步骤，食材自己冒出来</h2>
+      <p>边写做法，边自动识别要用到的食材和用量。</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="step"><mark>五花肉500克</mark>切麻将块，冷水下锅加<mark>两片姜</mark>、<mark>一勺料酒</mark>焯水。</div>
+          <div class="found"><span>五花肉 500g</span><span>姜 2片</span><span>料酒 1勺</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-list">
+      <h2>一整周，一份清单</h2>
+      <p>同一道菜排两次，用量自动翻倍。按超市的动线分组，调味料排在最后。</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="progress">已买 4 / 12 <b></b></div>
+          <div class="aisle">蔬菜</div>
+          <div class="tick on"><i></i><span class="n">番茄<small>番茄炒蛋 ×2</small></span><span class="q">4个</span></div>
+          <div class="tick on"><i></i><span class="n">西兰花<small>蒜蓉西兰花</small></span><span class="q">2个</span></div>
+          <div class="tick"><i></i><span>土豆<small>土豆炖牛腩</small></span><span class="q">3个</span></div>
+          <div class="aisle">肉类</div>
+          <div class="tick on"><i></i><span class="n">牛腩<small>土豆炖牛腩</small></span><span class="q">600g</span></div>
+          <div class="tick"><i></i><span>肉末<small>麻婆豆腐</small></span><span class="q">200g</span></div>
+          <div class="aisle">蛋奶豆制品</div>
+          <div class="tick on"><i></i><span class="n">鸡蛋<small>番茄炒蛋 ×2</small></span><span class="q">6个</span></div>
+          <div class="aisle">调味料</div>
+          <div class="tick"><i></i><span>生抽<small>土豆炖牛腩、麻婆豆腐</small></span><span class="q">3勺</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-share">
+      <h2>把这一周分享给家里人</h2>
+      <p>输入对方的 6 位用户码。对方能一起排菜、一起勾清单，而且不需要自己订阅。</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="code"><span>K</span><span>7</span><span>Q</span><span>2</span><span>M</span><span>F</span></div>
+          <div class="people">
+            <div class="person"><span class="avatar a1">妈</span><span>妈妈<small>菜单主人</small></span></div>
+            <div class="person"><span class="avatar a2">爸</span><span>爸爸<small>可以排菜、勾清单</small></span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-lang">
+      <h2>中文、英文，一道菜里混着写也行</h2>
+      <p>每一步用什么语言写，就按什么语言识别，一家人怎么习惯怎么写。</p>
+      <div class="ui lang" aria-hidden="true">
+        <div class="well">
+          <div class="step">锅里放<mark>少许油</mark>，下<mark>冰糖30g</mark>小火炒糖色。</div>
+          <div class="step" lang="en">Add <mark>1/2 cup soy sauce</mark> and <mark>1 1/2 tsp sugar</mark>.</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile t-import">
+      <h2>从链接导入菜谱</h2>
+      <p>贴一个菜谱网址，菜名、步骤、食材都替你填好，检查一下就能保存。</p>
+      <div class="ui" aria-hidden="true">
+        <div class="well">
+          <div class="url">xiachufang.com/recipe/…</div>
+          <div class="got"><span><b>6</b>步</span><span><b>11</b>样食材</span><span><b>3</b>人份</span></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <nav class="more" aria-label="帮助与条款">
+    <a class="pill-link" href="/zh/support"><b>支持与常见问题</b><span>遇到问题怎么找我们</span></a>
+    <a class="pill-link" href="/zh/privacy"><b>隐私政策</b><span>App 存了什么、怎么删掉</span></a>
+    <a class="pill-link" href="/zh/terms"><b>使用条款</b><span>含订阅条款</span></a>
+  </nav>
 </main>
 
-<footer>
-  排排菜 / Mealan <span class="sep">·</span>
-  <a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a> <span class="sep">·</span>
-  <a href="/zh/privacy">隐私政策</a> <span class="sep">·</span>
+<footer class="foot">
+  <span>排排菜 / Mealan</span>
+  <span class="grow"></span>
+  <a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a>
+  <a href="/zh/privacy">隐私政策</a>
   <a href="/zh/terms">使用条款</a>
 </footer>
 
+</div>
 </body>
 </html>
