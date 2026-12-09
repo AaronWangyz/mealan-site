@@ -220,6 +220,7 @@ a:focus-visible, .pill-link:focus-visible {
   font: 600 clamp(1.35rem, 2.6vw, 1.85rem)/1.4 var(--display);
   letter-spacing: -0.01em;
 }
+.problem .before, .problem .after { text-wrap: balance; }
 .problem .before { color: var(--muted); }
 .problem .after { color: var(--ink); display: block; margin-top: .5em; }
 
