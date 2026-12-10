@@ -23,120 +23,97 @@
   <section class="hero">
     <span class="badge">In development. Not on the App Store yet.</span>
     <h1>Plan the week's cooking together</h1>
-    <p class="sub">Write or import recipes, pick what to eat each day, and get one shopping
-      list for the week. Share it with the people you cook for.</p>
+    <p class="sub">Write or import recipes, drop them into breakfast, lunch and dinner, and the
+      week's shopping list adds itself up.</p>
 
-    <div class="stage" role="img" aria-label="The Mealan week plan on an iPhone, with recognised ingredients and a shared shopping list beside it">
-      <div class="phone" aria-hidden="true">
+  </section>
+
+  <section class="walk" aria-label="Three screens of Mealan">
+    <div class="walk-phone">
+      <div class="phone">
         <div class="screen">
-          <div class="bar"><b>Week plan</b><span>This week</span></div>
-          <div class="grid7">
-            <span></span><span class="h">Breakfast</span><span class="h">Lunch</span><span class="h">Dinner</span>
-            <span class="d">Mon</span><span class="m">Chicken congee</span><span class="m e"></span><span class="m">Tomato &amp; egg stir-fry</span>
-            <span class="d">Tue</span><span class="m e"></span><span class="m">Leftover congee</span><span class="m">Pan-seared steak</span>
-            <span class="d today">Wed</span><span class="m">Overnight oats</span><span class="m e"></span><span class="m">Mapo tofu</span>
-            <span class="d">Thu</span><span class="m e"></span><span class="m">Pasta bake</span><span class="m">Garlic broccoli</span>
-            <span class="d">Fri</span><span class="m">Overnight oats</span><span class="m e"></span><span class="m">Tomato &amp; egg stir-fry</span>
-            <span class="d">Sat</span><span class="m e"></span><span class="m e"></span><span class="m">Braised beef brisket</span>
-            <span class="d">Sun</span><span class="m">Pancakes</span><span class="m">Noodle soup</span><span class="m e"></span>
+          <div class="strip">
+            <picture>
+                <source srcset="/img/en/screen-week-dark.png" media="(prefers-color-scheme: dark)" width="600" height="1304">
+                <img class="shot" src="/img/en/screen-week.png" width="600" height="1304" alt="The week plan: breakfast, lunch and dinner filled in for every day">
+              </picture>
+            <picture>
+                <source srcset="/img/en/screen-list-dark.png" media="(prefers-color-scheme: dark)" width="600" height="1304">
+                <img class="shot" src="/img/en/screen-list.png" width="600" height="1304" alt="The shopping list for the week, grouped by supermarket section">
+              </picture>
+            <picture>
+                <source srcset="/img/en/screen-recipe-dark.png" media="(prefers-color-scheme: dark)" width="600" height="1304">
+                <img class="shot" src="/img/en/screen-recipe.png" width="600" height="1304" alt="A recipe: the steps, and the ingredients picked out of them">
+              </picture>
           </div>
         </div>
       </div>
-
-      <div class="float float-l" aria-hidden="true">
-        <div class="t">Found in your steps</div>
-        <div class="row"><span>Pork belly</span><span class="q">500 g</span></div>
-        <div class="row"><span>Ginger</span><span class="q">2 slices</span></div>
-        <div class="row"><span>Cooking wine</span><span class="q">1 tbsp</span></div>
-      </div>
-
-      <div class="float float-r" aria-hidden="true">
-        <div class="t">Shopping list</div>
-        <div class="tick on"><i></i><span class="n">Tomato, 4<small>Tomato &amp; egg stir-fry ×2</small></span></div>
-        <div class="tick"><i></i><span>Eggs, 6<small>Tomato &amp; egg stir-fry ×2</small></span></div>
-      </div>
     </div>
+    <ol class="walk-notes">
+      <li>
+        <h2>Plan the week</h2>
+        <p>Tap a slot, pick a recipe. Breakfast, lunch and dinner, for everyone you cook for.</p>
+      </li>
+      <li>
+        <h2>One shopping list</h2>
+        <p>Everything you planned adds up into one list, grouped by supermarket section. Plan a dish twice and the amounts double.</p>
+      </li>
+      <li>
+        <h2>Cook from it</h2>
+        <p>Open the recipe and the steps are there, with the ingredients Mealan picked out of them.</p>
+      </li>
+    </ol>
   </section>
 
   <p class="problem">
     <span class="before">Recipes are in browser tabs, the plan is in one person's head, and the
       shopping list is on the fridge.</span>
-    <span class="after">Mealan puts them in one place the whole household can use.</span>
+    <span class="after">Mealan keeps all three in one app, and the people you cook with see the same one.</span>
   </p>
 
   <section class="bento" aria-label="What Mealan does">
-    <article class="tile t-steps">
-      <h2>Ingredients from your steps</h2>
-      <p>As you write each step, Mealan picks out the ingredients and amounts in it.</p>
-      <div class="ui" aria-hidden="true">
-        <div class="well">
-          <div class="step">Dice <mark>500 g of pork belly</mark>, blanch with <mark>2 slices of ginger</mark> and <mark>1 tbsp cooking wine</mark>.</div>
-          <div class="found"><span>pork belly 500 g</span><span>ginger 2 slices</span><span>cooking wine 1 tbsp</span></div>
-        </div>
-      </div>
-    </article>
 
-    <article class="tile t-list">
-      <h2>One list for the whole week</h2>
-      <p>Plan a dish twice and its amounts are doubled. Items are grouped by supermarket
-        section, with seasonings last.</p>
-      <div class="ui" aria-hidden="true">
-        <div class="well">
-          <div class="progress">4 of 12 bought <b></b></div>
-          <div class="aisle">Vegetables</div>
-          <div class="tick on"><i></i><span class="n">Tomato<small>Tomato &amp; egg stir-fry ×2</small></span><span class="q">4</span></div>
-          <div class="tick on"><i></i><span class="n">Broccoli<small>Garlic broccoli</small></span><span class="q">2</span></div>
-          <div class="tick"><i></i><span>Potato<small>Braised beef brisket</small></span><span class="q">3</span></div>
-          <div class="aisle">Meat</div>
-          <div class="tick on"><i></i><span class="n">Beef brisket<small>Braised beef brisket</small></span><span class="q">600 g</span></div>
-          <div class="tick"><i></i><span>Pork mince<small>Mapo tofu</small></span><span class="q">200 g</span></div>
-          <div class="aisle">Eggs and dairy</div>
-          <div class="tick on"><i></i><span class="n">Eggs<small>Tomato &amp; egg stir-fry ×2</small></span><span class="q">6</span></div>
-          <div class="aisle">Seasonings</div>
-          <div class="tick"><i></i><span>Soy sauce<small>Braised beef brisket, Mapo tofu</small></span><span class="q">3 tbsp</span></div>
-        </div>
-      </div>
-    </article>
 
     <article class="tile t-share">
       <h2>Share the week with your household</h2>
-      <p>Enter a family member's six-character user code. They can plan meals and tick off the list without a subscription of their own.</p>
-      <div class="ui" aria-hidden="true">
-        <div class="well">
-          <div class="code"><span>K</span><span>7</span><span>Q</span><span>2</span><span>M</span><span>F</span></div>
-          <div class="people">
-            <div class="person"><span class="avatar a1">S</span><span>Sam<small>Owns the plan</small></span></div>
-            <div class="person"><span class="avatar a2">A</span><span>Alex<small>Can edit the plan and the list</small></span></div>
-          </div>
-        </div>
+      <p>Enter a family member's six-character user code. They can plan meals and tick off the list without a subscription of their own, and they see every recipe in your account.</p>
+      <div class="ui shots">
+        <picture>
+              <source srcset="/img/en/share-code-dark.png" media="(prefers-color-scheme: dark)" width="600" height="224">
+              <img class="shot" src="/img/en/share-code.png" width="600" height="224" alt="The user code K7Q2MF shown in the app" loading="lazy" decoding="async">
+            </picture>
+        <picture>
+              <source srcset="/img/en/share-with-dark.png" media="(prefers-color-scheme: dark)" width="600" height="141">
+              <img class="shot" src="/img/en/share-with.png" width="600" height="141" alt="The plan is shared with Sam, with a button to revoke it" loading="lazy" decoding="async">
+            </picture>
       </div>
     </article>
 
     <article class="tile t-lang">
       <h2>English or 中文, even in one recipe</h2>
-      <p>Each step is read in the language it's written in.</p>
-      <div class="ui lang" aria-hidden="true">
-        <div class="well">
-          <div class="step">Add <mark>1/2 cup soy sauce</mark> and <mark>1 1/2 tsp sugar</mark>.</div>
-          <div class="step" lang="zh-Hans">锅里放<mark>少许油</mark>，下<mark>冰糖30g</mark>小火炒糖色。</div>
-        </div>
+      <p>Ingredients are picked out of each step in whichever language you wrote it in.</p>
+      <div class="ui">
+        <picture>
+              <source srcset="/img/en/lang-dark.png" media="(prefers-color-scheme: dark)" width="600" height="557">
+              <img class="shot" src="/img/en/lang.png" width="600" height="557" alt="One recipe with steps written in English and 中文, side by side" loading="lazy" decoding="async">
+            </picture>
       </div>
     </article>
 
     <article class="tile t-import">
       <h2>Bring recipes in from a link</h2>
       <p>Paste a link to a recipe page. Mealan fills in the name, steps and ingredients for you to check before saving.</p>
-      <div class="ui" aria-hidden="true">
-        <div class="well">
-          <div class="url">recipetineats.com/beef-and-broccoli</div>
-          <div class="got"><span><b>9</b>steps</span><span><b>15</b>ingredients</span><span><b>4</b>servings</span></div>
-        </div>
+      <div class="ui">
+        <picture>
+              <source srcset="/img/en/import-dark.png" media="(prefers-color-scheme: dark)" width="600" height="298">
+              <img class="shot" src="/img/en/import.png" width="600" height="298" alt="An imported recipe, with the note “Serves 2” and a link back to recipetineats.com" loading="lazy" decoding="async">
+            </picture>
       </div>
     </article>
   </section>
 
   <nav class="more" aria-label="Help and legal">
-    <a class="pill-link" href="/support"><b>Support and common questions</b><span>Email the developer</span></a>
+    <a class="pill-link" href="/support"><b>Support and common questions</b><span>Email me</span></a>
     <a class="pill-link" href="/privacy"><b>Privacy Policy</b><span>What the app stores, and how to delete it</span></a>
     <a class="pill-link" href="/terms"><b>Terms of Use</b><span>Including the subscription terms</span></a>
   </nav>
@@ -145,7 +122,7 @@
 <footer class="foot">
   <span>Mealan / 排排菜</span>
   <span class="grow"></span>
-  <a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a>
+  <a href="mailto:aaron@mealan.me">aaron@mealan.me</a>
   <a href="/privacy">Privacy</a>
   <a href="/terms">Terms</a>
 </footer>

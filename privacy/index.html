@@ -34,7 +34,7 @@ data. Usage statistics and crash reports are optional and can be turned off in t
 <h2>Who we are</h2>
 <p>Mealan is developed and operated by an individual developer based in Australia ("we", "us").
 For any question about this policy, or to request access to or deletion of your data, email
-<a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a>.</p>
+<a href="mailto:aaron@mealan.me">aaron@mealan.me</a>.</p>
 
 <h2>What the app stores</h2>
 
@@ -45,7 +45,8 @@ with a randomly generated account ID and a six-character user code. You do not n
 name, email address or phone number to use the app.</li>
 <li>You may choose to <strong>link a phone number</strong>, which lets you restore your data on a new
 phone. If you do, we store the number with your account and send a verification code to it by SMS.
-The number is never shown to other users of the app and is never included in usage statistics.</li>
+The app does not show the number to other users anywhere, and it is never included in usage
+statistics.</li>
 <li>You can set a display name. It is "Me" by default and is shown to people you share a plan with.</li>
 </ul>
 
@@ -84,7 +85,7 @@ your account ID. It does not contain any of your content. Crash reports are proc
 <strong>Firebase Crashlytics</strong> (Google). If you turn the setting off, any crash reports still
 waiting on your device are deleted instead of sent.</p>
 
-<h3>5. Subscriptions</h3>
+<h3>5. Subscriptions (handled by Apple; we never hold payment details)</h3>
 <p>Subscriptions are purchased and processed entirely by <strong>Apple</strong>. We never see your
 payment card details or your Apple ID. Apple tells us whether a subscription is active, together
 with an identifier derived from your Mealan account ID, so that we can enable the paid features on
@@ -96,8 +97,8 @@ the right account. Your purchase history with Apple is covered by
 <li><strong>People you share a plan with.</strong> They can see and edit that plan and its shopping
 list, and they can see <strong>every recipe in your account</strong>, not only the ones used in the
 plan, because the app lets them add any of your recipes to it. Recipes you add later become visible
-to them as well. They also see your display name. They cannot see your phone number, your settings,
-or a plan you have not shared with them. You can stop sharing at any time; their access to the plan
+to them as well. They also see your display name. The app does not show them your phone number or
+your settings, and they cannot see a plan you have not shared with them. You can stop sharing at any time; their access to the plan
 and to your recipes ends with it, unless you still share another plan with them.</li>
 <li><strong>Anyone who has your user code</strong> can share a plan with you. It arrives as a notice in
 the app that you can accept or ignore, and ignoring it only hides the plan. Your user code alone
@@ -111,18 +112,18 @@ brokers. We may disclose your data where the law requires it, and will tell you 
 the law prevents us from doing so.</p>
 
 <h2>Where your data is stored</h2>
-<p>Your account and content are stored by Google on Google Cloud servers. Usage statistics are
-stored by PostHog on servers in the United States. Your data may therefore be processed outside the
-country you live in.</p>
+<p>Your account and content are stored by Google in Cloud Firestore, in the
+<strong>us-central1</strong> region (Iowa, in the United States). Usage statistics are stored by
+PostHog, also in the United States. If you do not live in the United States, your data is processed
+outside the country you live in.</p>
 
 <h2>How long we keep it</h2>
 <ul>
 <li>Your account and its content: until you delete the account or ask us to delete it. Removing the
 app from your phone does not delete the account, and the data stays with us until the account
 is deleted.</li>
-<li>Usage statistics: one year, the retention period PostHog applies to our plan, after which they
-are deleted.</li>
-<li>Crash reports: retained by Crashlytics for about 90 days.</li>
+<li>Usage statistics: one year, which is the retention period on our PostHog plan.</li>
+<li>Crash reports: 90 days, after which Crashlytics deletes them.</li>
 </ul>
 
 <h2>Your choices</h2>
@@ -136,23 +137,25 @@ number from our systems, and plans you have shared are no longer available to th
 them with. Deletion cannot be undone. It does not cancel an Apple subscription; you need to cancel
 that in the App Store.</li>
 <li><strong>Request a copy of your data, a correction, or help with deleting it,</strong> by emailing
-<a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a>. Include your six-character user
+<a href="mailto:aaron@mealan.me">aaron@mealan.me</a>. Include your six-character user
 code, which you can copy from your account page, so that we can find the right account. We will
 respond within 30 days.</li>
-<li>Deleting the app from your phone does not delete your account, because the account exists so
-that your data is not lost with the phone. To delete your account, use Delete Account.</li>
 </ul>
 <p>If you are in the European Economic Area or the United Kingdom, you have the right to access,
 correct and delete your personal data, to restrict or object to its processing, and to receive it in
 a portable format. Our legal basis for running the app and storing your content is the performance
-of our contract with you. Our legal basis for usage statistics and crash reports is your consent. If
-you are in Australia, the Australian Privacy Principles apply and you may complain to the Office of
-the Australian Information Commissioner. If you are in California, we do not sell or share your
+of our contract with you. Our legal basis for usage statistics and crash reports is our
+legitimate interest in knowing how the app is used and when it fails; you can turn both off at any
+time in Settings → Privacy. You may also complain to the data protection
+authority in your country. If you are in Australia, the Privacy Act 1988 and the Australian Privacy
+Principles in it apply, and you may complain to the Office of the Australian Information
+Commissioner. If you are in California, we do not sell or share your
 personal information, as those terms are defined in the CCPA.</p>
 
 <h2>Children</h2>
 <p>Mealan is not directed at children, and we do not knowingly collect personal data from children
-under 13 (or under 16 in the European Economic Area). If you believe a child has given us personal
+under 13, or under the age set by your country in the European Economic Area, which is between 13
+and 16. If you believe a child has given us personal
 data, contact us and we will delete it.</p>
 
 <h2>Security</h2>
@@ -168,7 +171,7 @@ change materially affects you, we will also tell you in the app.</p>
 
 <footer>
   Mealan / 排排菜 <span class="sep">·</span>
-  <a href="mailto:mealan.aaron@gmail.com">mealan.aaron@gmail.com</a> <span class="sep">·</span>
+  <a href="mailto:aaron@mealan.me">aaron@mealan.me</a> <span class="sep">·</span>
   <a href="/support">Support</a> <span class="sep">·</span>
   <a href="/privacy">Privacy</a> <span class="sep">·</span>
   <a href="/terms">Terms</a>
