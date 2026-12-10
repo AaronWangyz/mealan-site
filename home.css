@@ -205,9 +205,12 @@ a:focus-visible, .pill-link:focus-visible {
     .walk-notes li:nth-child(2) { view-timeline-name: --n2; }
     .walk-notes li:nth-child(3) { view-timeline-name: --n3; }
 
-    /* 滚到一段就吸住，不让文案停在两段中间 */
+    /* 翻页时吸住，不让文案停在两段中间。
+       第一段不设吸附点：它离页顶只有 ~250px，落在浏览器的吸附距离内，
+       会把刚打开的页面和滚回顶部的动作一起吸到第一段上。
+       第一页截图本来就一直是底图，第一段不吸也不会错位。 */
     html { scroll-snap-type: y proximity; }
-    .walk-notes li { scroll-snap-align: center; }
+    .walk-notes li:nth-child(n+2) { scroll-snap-align: center; }
   }
 }
 @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
