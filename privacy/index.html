@@ -47,6 +47,11 @@ name, email address or phone number to use the app.</li>
 phone. If you do, we store the number with your account and send a verification code to it by SMS.
 The app does not show the number to other users anywhere, and it is never included in usage
 statistics.</li>
+<li>Each time it starts, the app registers with Apple's push notification service and gives the
+<strong>device token</strong> it receives to Firebase. Firebase uses the token to confirm, with a
+silent notification you never see, that a request for a verification code really comes from your
+phone, instead of asking you to solve a picture puzzle. The app sends no notifications of its own,
+and we do not use the token for anything else.</li>
 <li>You can set a display name. It is "Me" by default and is shown to people you share a plan with.</li>
 </ul>
 
@@ -105,7 +110,8 @@ the app that you can accept or ignore, and ignoring it only hides the plan. Your
 gives no one access to your data.</li>
 <li><strong>Service providers</strong> that process data on our behalf: Google (Firebase Authentication,
 Cloud Firestore, Crashlytics, and the SMS that delivers your verification code), PostHog (usage
-statistics) and Apple (the App Store and subscriptions).</li>
+statistics) and Apple (the App Store, subscriptions, and the push notification service that
+carries the silent verification notification).</li>
 </ul>
 <p>We do not sell or rent your data, and we do not share it with advertising networks or data
 brokers. We may disclose your data where the law requires it, and will tell you if we do, unless
