@@ -89,6 +89,8 @@ a:focus-visible, .pill-link:focus-visible {
   color: var(--muted);
   font-size: .875rem;
 }
+a.badge { text-decoration: none; }
+a.badge:hover { color: var(--accent); border-color: var(--accent); }
 .badge::before {
   content: ""; width: 8px; height: 8px; border-radius: 50%;
   background: var(--accent);
